@@ -1,6 +1,13 @@
 import streamlit as st
 import pandas as pd
+
+import os
+os.environ["JAVA_HOME"] = "/usr/lib/jvm/java-17-openjdk-amd64"
+
 import h2o
+h2o.init()
+
+
 from h2o.automl import H2OAutoML
 import os
 
